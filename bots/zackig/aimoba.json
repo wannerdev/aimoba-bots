@@ -1,0 +1,5 @@
+{
+  "name": "zackig",
+  "runtime": "node",
+  "entry": "bot.js"
+}
